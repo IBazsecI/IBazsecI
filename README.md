@@ -33,11 +33,7 @@ Currently exploring **Python, Go, automation, and AI-driven security.**
 [![YouTube](https://img.shields.io/badge/YouTube-211D19?style=for-the-badge&logo=youtube&logoColor=CDBBA5)](https://www.youtube.com/@Bazsec)
 [![Instagram](https://img.shields.io/badge/Instagram-211D19?style=for-the-badge&logo=instagram&logoColor=CDBBA5)](https://www.instagram.com/bazsecc/)
 [![X](https://img.shields.io/badge/X-211D19?style=for-the-badge&logo=x&logoColor=CDBBA5)](https://x.com/Bazsecc)
-[![Threads](https://img.shields.io/badge/Threads-211D19?style=for-the-badge&logo=threads&logoColor=CDBBA5)](https://www.threads.com/@bazsecc)
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-211D19?style=for-the-badge&logo=linkedin&logoColor=CDBBA5)](https://www.linkedin.com/in/kemal-baz-penetrationtester-ethicalhacking/)
-[![GitHub](https://img.shields.io/badge/GitHub-211D19?style=for-the-badge&logo=github&logoColor=CDBBA5)](https://github.com/IBazsecI)
-[![Reddit](https://img.shields.io/badge/Reddit-211D19?style=for-the-badge&logo=reddit&logoColor=CDBBA5)](https://www.reddit.com/user/Bazsec/)
 
 </div>
 
