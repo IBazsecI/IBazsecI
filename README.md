@@ -6,32 +6,13 @@
 
 <br>
 
-Security researcher & developer.<br>
-When something in my life needs fixing, I build a tool for it,<br>
-release it **free and open source**, and tell the story on **[YouTube](https://www.youtube.com/@Bazsec)**.
+Hi, I'm Kemal — a security researcher and developer based in Lithuania.
+
+Most of what I build starts with a small problem in my own life:<br>
+something that wastes my time, costs me money, or just doesn't feel safe.<br>
+I fix it for myself first, then share it here so anyone can use it.
 
 <br>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=211D19&height=2" width="40%" alt="" />
-
-## NOW BUILDING
-
-**Paste Guard** — redacts passwords, keys and personal data before you paste them into AI chats<br>
-**Screenshot Redactor** — blurs emails, keys and faces before you share a screenshot<br>
-**Record Mode** — hides notifications and private windows while you record or share your screen<br>
-**Driver Tracker** — real profit per hour for rideshare drivers, becoming a mobile app
-
-<sub>⭐ Star or watch to follow along</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=211D19&height=2" width="40%" alt="" />
-
-## CONTRIBUTING TO
-
-[nuclei](https://github.com/projectdiscovery/nuclei) · [pentagi](https://github.com/vxcontrol/pentagi) · [arsenal-ng](https://github.com/halilkirazkaya/arsenal-ng)
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=211D19&height=2" width="40%" alt="" />
-
-<br><br>
 
 [![YouTube](https://img.shields.io/badge/YouTube-211D19?style=for-the-badge&logo=youtube&logoColor=CDBBA5)](https://www.youtube.com/@Bazsec)
 [![Instagram](https://img.shields.io/badge/Instagram-211D19?style=for-the-badge&logo=instagram&logoColor=CDBBA5)](https://www.instagram.com/bazsecc/)
