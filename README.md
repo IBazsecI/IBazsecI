@@ -1,99 +1,44 @@
- <div align="center">
+<div align="center">
 
 # B A Z S E C
 
-*Security Researcher & DevSecOps*
+*I build what I need — and share it in public.*
 
-*Quality Over Quantity.*
+<br>
 
-</div>
+Security researcher & developer.<br>
+When something in my life needs fixing, I build a tool for it,<br>
+release it **free and open source**, and tell the story on **[YouTube](https://www.youtube.com/@Bazsec)**.
 
-<div align="center">
+<br>
 
-## ABOUT
+<img src="https://capsule-render.vercel.app/api?type=rect&color=211D19&height=2" width="40%" alt="" />
 
-Security researcher and developer focused on penetration testing, secure software, and AI security.
+## NOW BUILDING
 
-Through **Bazsec**, I'm building a channel that explores cybersecurity beyond the basics.
+**Paste Guard** — redacts passwords, keys and personal data before you paste them into AI chats<br>
+**Screenshot Redactor** — blurs emails, keys and faces before you share a screenshot<br>
+**Record Mode** — hides notifications and private windows while you record or share your screen<br>
+**Driver Tracker** — real profit per hour for rideshare drivers, becoming a mobile app
 
-**Cybersecurity & Ethical Hacking** — Pentesting, security tools, and real-world attack scenarios.
+<sub>⭐ Star or watch to follow along</sub>
 
-**Technology** — Modern software, systems, and infrastructure.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=211D19&height=2" width="40%" alt="" />
 
-**Storytelling** — The stories behind hacks, breaches, and the people who shape cybersecurity.
+## CONTRIBUTING TO
 
-Currently exploring **Python, Go, automation, and AI-driven security.**
+[nuclei](https://github.com/projectdiscovery/nuclei) · [pentagi](https://github.com/vxcontrol/pentagi) · [arsenal-ng](https://github.com/halilkirazkaya/arsenal-ng)
 
-</div>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=211D19&height=2" width="40%" alt="" />
 
-<div align="center">
-
-## CONNECT
+<br><br>
 
 [![YouTube](https://img.shields.io/badge/YouTube-211D19?style=for-the-badge&logo=youtube&logoColor=CDBBA5)](https://www.youtube.com/@Bazsec)
 [![Instagram](https://img.shields.io/badge/Instagram-211D19?style=for-the-badge&logo=instagram&logoColor=CDBBA5)](https://www.instagram.com/bazsecc/)
 [![X](https://img.shields.io/badge/X-211D19?style=for-the-badge&logo=x&logoColor=CDBBA5)](https://x.com/Bazsecc)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-211D19?style=for-the-badge&logo=linkedin&logoColor=CDBBA5)](https://www.linkedin.com/in/kemal-baz-penetrationtester-ethicalhacking/)
 
-</div>
-
----
-
-<div align="center">
-
-## THE ARSENAL
-
-<table>
-<tr>
-<td align="center" width="25%">
-
-**BACKEND**
-
-<img src="https://skillicons.dev/icons?i=go,python,bash,postgres&theme=dark" width="112" alt="Go, Python, Bash, PostgreSQL" />
-
-</td>
-<td align="center" width="25%">
-
-**FRONTEND**
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark" width="112" alt="HTML, CSS, JavaScript, React" />
-
-</td>
-<td align="center" width="25%">
-
-**DEVSECOPS**
-
-<img src="https://skillicons.dev/icons?i=docker,git,githubactions,linux&theme=dark" width="112" alt="Docker, Git, GitHub Actions, Linux" />
-
-</td>
-<td align="center" width="25%">
-
-**CYBERSEC**
-
-<img src="https://skillicons.dev/icons?i=kali,linux,python,bash&theme=dark" width="112" alt="Kali Linux, Linux, Python, Bash" />
-
-</td>
-</tr>
-</table>
-
-[![Nmap](https://img.shields.io/badge/Nmap-211D19?style=flat-square&logo=linux&logoColor=CDBBA5)](https://nmap.org/)
-[![Burp Suite](https://img.shields.io/badge/Burp_Suite-211D19?style=flat-square&logo=burpsuite&logoColor=CDBBA5)](https://portswigger.net/burp)
-[![Wireshark](https://img.shields.io/badge/Wireshark-211D19?style=flat-square&logo=wireshark&logoColor=CDBBA5)](https://www.wireshark.org/)
-[![Metasploit](https://img.shields.io/badge/Metasploit-211D19?style=flat-square&logo=metasploit&logoColor=CDBBA5)](https://www.metasploit.com/)
-
-</div>
-
----
-
-<div align="center">
-
-## GITHUB ACTIVITY
-
-<img src="https://github-stats-extended.vercel.app/api?username=IBazsecI&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=CDBBA5&icon_color=9C8974&text_color=D0C8BE&cache_seconds=86400" width="80%" alt="GitHub Stats" />
-
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=IBazsecI&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=CDBBA5&text_color=D0C8BE&cache_seconds=86400" width="60%" alt="Most Used Languages" />
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=211D19&height=2" width="65%" alt="" />
+<br>
 
 <sub>THINK LIKE AN ATTACKER · BUILD LIKE AN ENGINEER</sub>
 
